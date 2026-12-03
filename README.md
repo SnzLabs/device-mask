@@ -9,7 +9,7 @@ spoofing: the checker or tester app shows the chosen values, the real eSIM,
 hardware, SIM and system values are never changed.
 
 - Package: `com.device.mask`
-- Current version: **1.0.27** (versionCode 68)
+- Current version: **1.0.35** (versionCode 76)
 - Hook version: **0.4.9** (the LSPosed module marker)
 - Requires: rooted Android (KernelSU or Magisk) + LSPosed, Android 10+
 
@@ -44,13 +44,13 @@ values, while your real device, SIM and eSIM stay exactly as they are.
 - **Per-function toggles** — every spoofed field (model, country,
   operator, timezone, EID, IMEI/IMSI/ICCID, phone number, MAC, WebView
   user-agent, …) can be switched on or off individually.
-- **Random all** — one tap randomises model, country and operator.
+- **Random all** — one tap randomises the device identity (EID, IMEI,
+  serial, Android ID, MAC, WiFi, …) and the timezone/GPS, while keeping
+  your country and mobile/SIM fields (ICCID, IMSI, phone number,
+  operator) exactly as they are. Tap Random Country separately to
+  change the country.
 - **Hook Target picker** — the module only runs in the apps you tick in
   LSPosed scope.
-- **Activation card** — the header shows whether the module actually ran
-  in this boot (green *Activated* / red *Module is inactive*), proven by
-  three independent channels (property marker, provider health report,
-  marker file).
 - **Diagnose** — a built-in diagnostic screen that shows the operator
   values by channel, so a mismatch can be traced instead of guessed.
 - **Premium** — a free tier (10 models, 10 countries) and a premium tier
