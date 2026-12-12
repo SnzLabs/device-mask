@@ -9,7 +9,7 @@ spoofing: the checker or tester app shows the chosen values, the real eSIM,
 hardware, SIM and system values are never changed.
 
 - Package: `com.device.mask`
-- Current version: **1.0.35** (versionCode 76)
+- Current version: **1.0.39** (versionCode 80)
 - Hook version: **0.4.9** (the LSPosed module marker)
 - Requires: rooted Android (KernelSU or Magisk) + LSPosed, Android 10+
 
@@ -19,7 +19,7 @@ hardware, SIM and system values are never changed.
   model, manufacturer, brand, fingerprint and codename, from 1068
   real models.
 - **Spoof your location and country** — GPS coordinates, country and
-  timezone follow the country you pick (118 countries).
+  timezone follow the country you pick (220 countries, 301 timezones).
 - **Spoof your network** — operator, operator name, MCC/MNC, SIM serial
   (ICCID), IMSI and phone number, per SIM.
 - **Spoof your EID** — the eSIM identifier shown to apps can be changed
@@ -39,18 +39,27 @@ values, while your real device, SIM and eSIM stay exactly as they are.
 - **1068 device models** across all major brands (Samsung, Pixel, OnePlus,
   Xiaomi, Vivo, OPPO, Huawei, iPhone, ROG, and more), each with its real
   fingerprint, codename and CPU/GPU where known.
-- **118 countries** with operators, dial codes, timezones and GPS
+- **220 countries** with operators, dial codes, timezones and GPS
   coordinates — pick a country and the operator, timezone and GPS follow.
+  **301 timezones**, including every zone of multi-zone countries.
 - **Per-function toggles** — every spoofed field (model, country,
   operator, timezone, EID, IMEI/IMSI/ICCID, phone number, MAC, WebView
   user-agent, …) can be switched on or off individually.
 - **Random all** — one tap randomises the device identity (EID, IMEI,
-  serial, Android ID, MAC, WiFi, …) and the timezone/GPS, while keeping
-  your country and mobile/SIM fields (ICCID, IMSI, phone number,
-  operator) exactly as they are. Tap Random Country separately to
-  change the country.
-- **Hook Target picker** — the module only runs in the apps you tick in
-  LSPosed scope.
+  serial, Android ID, MAC, WiFi, …), the timezone/GPS and the SIM/mobile
+  fields (ICCID, IMSI, phone number, operator) within your chosen
+  country — the country itself never changes. Phone numbers always use
+  the correct format for the country. A **floating shortcut button**
+  keeps Random all one tap away on every screen.
+- **Works on all devices** — broader LSPosed compatibility, so the
+  module loads on older LSPosed versions as well as the latest, not
+  just the newest release.
+- **More security** — more identity channels covered and kept
+  consistent (operator codes, ICCID, hardware, system properties,
+  account and installed-app visibility), so a checker sees one
+  complete, matching device instead of a mix of real and spoofed values.
+- **All apps in scope** — the module runs in every app you tick in
+  LSPosed scope. There is no second list to manage inside the app.
 - **Diagnose** — a built-in diagnostic screen that shows the operator
   values by channel, so a mismatch can be traced instead of guessed.
 - **Premium** — a free tier (10 models, 10 countries) and a premium tier
