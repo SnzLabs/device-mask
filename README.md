@@ -9,7 +9,7 @@ spoofing: the checker or tester app shows the chosen values, the real eSIM,
 hardware, SIM and system values are never changed.
 
 - Package: `com.device.mask`
-- Current version: **1.0.39** (versionCode 80)
+- Current version: **1.0.41** (versionCode 82)
 - Hook version: **0.4.9** (the LSPosed module marker)
 - Requires: rooted Android (KernelSU or Magisk) + LSPosed, Android 10+
 
