@@ -8,8 +8,8 @@ values show up reliably every time you open a checked app. It is display-only
 spoofing: the checker or tester app shows the chosen values, the real eSIM,
 hardware, SIM and system values are never changed.
 
-- Package: `com.device.mask`
-- Current version: **1.0.41** (versionCode 82)
+- Package: `io.github.snzlabs.devicemask`
+- Current version: **1.0.42** (versionCode 83)
 - Hook version: **0.4.9** (the LSPosed module marker)
 - Requires: rooted Android (KernelSU or Magisk) + LSPosed, Android 10+
 
