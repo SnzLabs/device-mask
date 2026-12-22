@@ -11,9 +11,19 @@ spoofing: the checker or tester app shows the chosen values, the real eSIM,
 hardware, SIM and system values are never changed.
 
 - Package: `io.github.snzlabs.devicemask`
-- Current version: **1.0.43** (versionCode 84)
+- Current version: **1.0.44** (versionCode 85)
 - Hook version: **0.4.9** (the LSPosed module marker)
 - Requires: rooted Android (KernelSU or Magisk) + LSPosed, Android 10+
+
+## What's new in v1.0.44
+
+- Diagnose now shows the true, accurate status with clear wording
+- Previous login can be restored easily, with a Copy username button
+- Notifications now also appear in the system notification bar
+- eSIM support now follows your EID toggle setting exactly
+- Update popup now has a Download button for the latest version
+- Screenshots are allowed on the login screen
+- General stability and reliability improvements
 
 ## What you can do with it
 
