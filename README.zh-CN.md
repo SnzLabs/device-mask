@@ -5,11 +5,21 @@
 **Device Mask** 是一款 LSPosed 模块，让所选应用看到不同的设备身份——型号、制造商、国家/地区、运营商、时区、EID 和 SIM 信息——而真实设备保持原样不受影响。凭借 **1068 款设备**以及应用与模块之间强劲、稳定的连接，每次打开已勾选的应用时，伪装数值都会可靠地生效。这只是显示层面的伪装：检测/测试应用会显示你所选的数值，真实的 eSIM、硬件、SIM 和系统数值永远不会被更改。
 
 - 包名：`io.github.snzlabs.devicemask`
-- 当前版本：**1.0.43**（versionCode 84）
+- 当前版本：**1.0.44**（versionCode 85）
 - Hook 版本：**0.4.9**（LSPosed 模块标记）
 - 系统要求：已 Root 的 Android（KernelSU 或 Magisk）+ LSPosed，Android 10 及以上
 - 下载：[最新版本](https://github.com/SnzLabs/device-mask/releases/latest)（[全部版本](https://github.com/SnzLabs/device-mask/releases)）
 - 源码：https://github.com/SnzLabs/device-mask
+
+## v1.0.44 更新内容
+
+- Diagnose 现在会以清晰的措辞显示真实、准确的状态
+- 可以轻松恢复之前的登录，并新增了复制用户名按钮
+- 通知现在也会出现在系统通知栏中
+- eSIM 支持现在完全遵循你的 EID 开关设置
+- 更新弹窗现在带有下载最新版本的按钮
+- 登录界面现在允许截图
+- 整体稳定性和可靠性改进
 
 ## 你可以用它做什么
 
@@ -51,7 +61,7 @@
 
 **无需向 Device Mask 本身授予 Root 权限**——只需在 LSPosed 中启用它并勾选目标应用。
 
-> 注意：如果你从使用旧签名密钥的非常旧的版本升级，请先卸载一次，再安装本版本（1.0.43）。
+> 注意：如果你从使用旧签名密钥的非常旧的版本升级，请先卸载一次，再安装本版本（1.0.44）。
 
 ## 从源码构建
 
