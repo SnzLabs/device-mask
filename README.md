@@ -4,31 +4,35 @@
 
 **Device Mask** is an LSPosed module that lets selected apps see a different
 device identity — model, manufacturer, country, operator, timezone, EID and
-SIM details — while the real device stays untouched. With 1068 devices and
+SIM details — while the real device stays untouched. With 1177 devices and
 a strong, stable connection between the app and the module, the spoofed
 values show up reliably every time you open a checked app. It is display-only
 spoofing: the checker or tester app shows the chosen values, the real eSIM,
 hardware, SIM and system values are never changed.
 
 - Package: `io.github.snzlabs.devicemask`
-- Current version: **1.0.44** (versionCode 85)
+- Current version: **1.0.45** (versionCode 86)
 - Hook version: **0.4.9** (the LSPosed module marker)
 - Requires: rooted Android (KernelSU or Magisk) + LSPosed, Android 10+
 
-## What's new in v1.0.44
+## What's new in v1.0.45
 
-- Diagnose now shows the true, accurate status with clear wording
-- Previous login can be restored easily, with a Copy username button
-- Notifications now also appear in the system notification bar
-- eSIM support now follows your EID toggle setting exactly
-- Update popup now has a Download button for the latest version
-- Screenshots are allowed on the login screen
+- Brand-new layout: Home, Profile, Checker, Profiles and Settings tabs
+- Device catalog expanded to 1,177 models, with numbered picker and Favorites (star your models to keep them on top)
+- Generic Battery, Generic Storage and Generic RAM spoofing, plus Device Name Mask
+- Saved Profiles with custom names, export/import, and ready-made Templates
+- New Refer system: invite friends from the app and both of you get premium days
+- Themes, including glossy glass styles, with readable text in light and dark
+- Clearer status on Home: module status, spoofed model/country, target apps and hook report, with a "Restart target & check hook" button
+- Target Apps: Clear renamed to Deselect, and deselecting all apps is now handled safely
+- Notifications can now include a picture
+- New "Fully Spoofed" quick action on Home: one tap selects all spoofing fields
 - General stability and reliability improvements
 
 ## What you can do with it
 
 - **Spoof your device** — make any selected app see a different phone:
-  model, manufacturer, brand, fingerprint and codename, from 1068
+  model, manufacturer, brand, fingerprint and codename, from 1177
   real models.
 - **Spoof your location and country** — GPS coordinates, country and
   timezone follow the country you pick (220 countries, 301 timezones).
@@ -48,7 +52,7 @@ values, while your real device, SIM and eSIM stay exactly as they are.
 
 ## Features
 
-- **1068 device models** across all major brands (Samsung, Pixel, OnePlus,
+- **1177 device models** across all major brands (Samsung, Pixel, OnePlus,
   Xiaomi, Vivo, OPPO, Huawei, iPhone, ROG, and more), each with its real
   fingerprint, codename and CPU/GPU where known.
 - **220 countries** with operators, dial codes, timezones and GPS
