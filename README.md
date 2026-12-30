@@ -11,22 +11,20 @@ spoofing: the checker or tester app shows the chosen values, the real eSIM,
 hardware, SIM and system values are never changed.
 
 - Package: `io.github.snzlabs.devicemask`
-- Current version: **1.0.45** (versionCode 86)
+- Current version: **1.0.46** (versionCode 87)
 - Hook version: **0.4.9** (the LSPosed module marker)
 - Requires: rooted Android (KernelSU or Magisk) + LSPosed, Android 10+
 
-## What's new in v1.0.45
+## What's new in v1.0.46
 
-- Brand-new layout: Home, Profile, Checker, Profiles and Settings tabs
-- Device catalog expanded to 1,177 models, with numbered picker and Favorites (star your models to keep them on top)
-- Generic Battery, Generic Storage and Generic RAM spoofing, plus Device Name Mask
-- Saved Profiles with custom names, export/import, and ready-made Templates
-- New Refer system: invite friends from the app and both of you get premium days
-- Themes, including glossy glass styles, with readable text in light and dark
-- Clearer status on Home: module status, spoofed model/country, target apps and hook report, with a "Restart target & check hook" button
-- Target Apps: Clear renamed to Deselect, and deselecting all apps is now handled safely
-- Notifications can now include a picture
-- New "Fully Spoofed" quick action on Home: one tap selects all spoofing fields
+**Fix for Android 17 and 18 beta. Fully tested and working.**
+
+- Android 17 support: device details (device name, brand, manufacturer, hardware, board, product, display ID) and fingerprint now apply correctly again in target apps on Android 17
+- Target app count corrected: Home, messages and Diagnose now show the true number of ticked apps from LSPosed scope
+- Scope approval handling corrected: apps already ticked in LSPosed scope no longer ask for approval again; approval is only requested for new apps
+- Improved device detail spoofing coverage, including system property reads
+- Smoother target app selection and scope handling
+- Device catalog: 1,177 models, 220 countries
 - General stability and reliability improvements
 
 ## What you can do with it
